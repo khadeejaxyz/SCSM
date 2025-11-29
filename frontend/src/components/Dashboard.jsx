@@ -12,7 +12,7 @@ import { RefreshCw } from "lucide-react"
 
 const Dashboard = () => {
   const [items, setItems] = useState([]);
-  const [role, setRole] = useState('citizen');
+  const [role, setRole] = useState(localStorage.getItem('role') || 'citizen');
   const [loading, setLoading] = useState(true);
   const [refreshKey, setRefreshKey] = useState(0);
 
